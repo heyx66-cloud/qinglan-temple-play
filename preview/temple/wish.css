@@ -1,0 +1,38 @@
+.wish-write { min-width: 0; background: linear-gradient(150deg, #eee5cc, #e4d8bb 62%, #d8d4bf); }
+.wish-write .panel-title { margin-bottom: 15px; }
+.wish-field-label { display: block; font-size: 14px; margin-bottom: 8px; color: #3b4c4d; }
+.wish-field {
+  width: 100%; display: block; resize: vertical; min-height: 116px; max-height: 180px;
+  border: 1px solid #aa937066; border-radius: 5px; padding: 13px 15px;
+  font: 400 17px/1.65 "Songti SC", "SimSun", serif; color: #273f46;
+  background: linear-gradient(152deg, #f7eed9, #ece1cb);
+  box-shadow: inset 0 1px 5px #886a4212;
+}
+.wish-field:focus-visible { outline: 2px solid #997147; outline-offset: 2px; }
+.wish-field-hint { color: #55574a; font-size: 12px; margin-top: 8px; }
+.wish-write .panel-actions { background: transparent; padding: 18px 0 4px; }
+.wish-write .primary:disabled { opacity: .54; }
+.wish-archive { margin: 18px auto 0; border-top: 1px solid #9e887858; padding-top: 12px; font-size: 14px; color: #344a4d; }
+.wish-archive summary { cursor: pointer; }
+.wish-archive ul { padding-left: 22px; margin: 9px 0 0; max-height: 148px; overflow-y: auto; }
+.wish-archive li { overflow-wrap: anywhere; white-space: pre-wrap; padding: 2px 0; }
+.wish-active .bottom-controls, .wish-active .ritual-status { visibility: hidden; }
+.wish-dock {
+  position: absolute; z-index: 4; left: 50%; bottom: max(23px, env(safe-area-inset-bottom));
+  transform: translateX(-50%); width: min(calc(100% - 28px), 368px);
+  padding: 9px 15px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  color: #f3ebda; background: #183841ed; border: 1px solid #e6debd57;
+  border-radius: 15px; box-shadow: 0 9px 30px #122b4550; backdrop-filter: blur(12px);
+  font-size: 15px;
+}
+.wish-dock.wish-aim { display: block; padding: 13px 17px 11px; }
+.wish-hint { min-height: 24px; text-align: center; font-size: 14px; color: #f7edda; }
+.wish-meter { height: 12px; margin: 10px 4px 13px; position: relative; border-radius: 10px; background: #d3ddde38; }
+.wish-window { position: absolute; top: 0; bottom: 0; border-radius: 8px; background: linear-gradient(90deg, #c79651, #f1d492); box-shadow: 0 0 11px #ffda8766; }
+.wish-power { position: absolute; top: 50%; left: 0; width: 13px; height: 13px; transform: translate(-50%, -50%); border: 2px solid #55707a; border-radius: 50%; background: #fffaeb; box-shadow: 0 0 8px #fff5cdad; }
+.wish-aim-actions { display: flex; justify-content: center; gap: 8px; }
+.wish-aim-actions .primary { background: #e7c38e; color: #253d46; border: 1px solid #f1d9b4; }
+.wish-aim-actions .primary:hover { background: #f0d5a8; }
+.wish-aim-actions .primary:disabled { opacity: .5; }
+.wish-quiet { border: 1px solid #e6debd61; border-radius: 5px; padding: 8px 13px; min-height: 42px; background: transparent; color: #f3ebda; }
+.wish-quiet:hover { background: #ffffff17; }

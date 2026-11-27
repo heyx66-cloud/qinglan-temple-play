@@ -1,0 +1,13 @@
+Qinglan Inscription — web subset of LXGW WenKai Regular.
+Copyright 2021–2026 LXGW. Copyright 2020 The Klee Project Authors.
+Upstream: https://github.com/lxgw/LxgwWenKai
+License including reserved names and additional permission: OFL-kai.txt
+
+Qinglan Book — web subset of Noto Serif CJK SC Regular.
+© 2017–2024 Adobe (http://www.adobe.com/).
+Upstream: https://github.com/notofonts/noto-cjk/tree/main/Serif
+License: OFL-song.txt
+
+Both derivatives are distributed under SIL Open Font License 1.1. The original
+notices are retained in the fonts. The subsets have new internal family and
+PostScript names and contain the characters needed by this edition's fortunes.

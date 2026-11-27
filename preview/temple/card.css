@@ -1,0 +1,85 @@
+@font-face {
+  font-family: 'Qinglan Inscription';
+  src: url('assets/fonts/inscription.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Qinglan Book';
+  src: url('assets/fonts/book.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.dialog[data-panel="fortune"] {
+  width: min(100%, 430px);
+  background: #d6dfcc;
+  color: #243b33;
+  scrollbar-gutter: auto;
+}
+.fortune-paper {
+  padding: 9px;
+  color: #243b33;
+  background-color: #d6dfcc;
+  background-image: radial-gradient(ellipse at 12% 20%, #ececce50, transparent 65%),
+    url('assets/cards/paper.webp');
+  background-size: auto, 128px 128px;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.fortune-border {border: 3px double #637f6d;}
+.fortune-scene::after {display: none;}
+.fortune-picture {aspect-ratio: 1.84; object-position: 50% 56%; filter: none;}
+.fortune-number, .fortune-grade, .fortune-poem h2, .fortune-note h2, .bamboo-number {
+  font-family: 'Qinglan Inscription', serif;
+  font-weight: 400;
+  font-synthesis: none;
+}
+.journal-number, .journal-grade:not(.pending-grade) {
+  font-family: 'Qinglan Inscription', serif;
+}
+.fortune-number {
+  padding: 8px clamp(13px,5vw,24px);
+  font-size: clamp(25px,6vw,30px);
+  border-color: #637f6d;
+}
+.fortune-grade {
+  color: #84482f;
+  min-width: 0;
+  padding: 1px 6px 0;
+  font-size: 23px;
+  border: 1px solid #9e654d;
+  transform: none;
+}
+.fortune-poem {
+  min-height: auto;
+  padding: 18px clamp(10px,4vw,21px) 17px;
+  gap: clamp(7px,3vw,20px);
+}
+.fortune-poem h2, .fortune-note h2 {color: #344c3e; line-height: 1.15;}
+.fortune-poem h2 {font-size: clamp(27px,7.2vw,34px); letter-spacing: .14em;}
+.poem-lines {min-width: 0; gap: 3px;}
+.poem-lines p {
+  font: 400 clamp(20px,5.6vw,26px)/1.28 'Qinglan Book', serif;
+  letter-spacing: .15em;
+  white-space: nowrap;
+}
+.fortune-note {
+  align-items: flex-start;
+  padding: 16px clamp(12px,4vw,20px) 19px;
+  gap: clamp(12px,4vw,22px);
+  border-top: 1px solid #809782;
+}
+.fortune-note h2 {font-size: 25px; margin: 3px 0 0; letter-spacing: .14em;}
+.fortune-note p {
+  font: 400 17px/1.8 'Qinglan Book', serif;
+  font-synthesis: none;
+  letter-spacing: .02em;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.dialog[data-panel="fortune"] .panel-actions {background: #d6dfcc; padding: 5px 16px 14px;}
+#motion {min-height: 40px; font-size: 14px; background: #ece4c9; color: #253e35; margin-right: 6px;}
+#motion[aria-pressed="true"] {background: #344e42; color: white;}
+.ritual-status #cancel-walk {min-height: 40px;}
