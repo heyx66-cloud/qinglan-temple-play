@@ -19,14 +19,14 @@
   const motion = window.RitualMotion.session({
     start:window.startTempleMotion,atTable:()=>ready&&!document.hidden&&!panel&&state().fortunePhase==='atTable',
     canEnable:()=>ready&&!document.hidden&&!panel&&['atTable','shaking'].includes(state().fortunePhase),
-    shake:shakeCup,notify:announce,now:()=>performance.now(),
+    shake:shakeCup,notify:announce,now:()=>performance.now(),move:v=>{if(scene)scene.motionRock=v;},
     changed(value){
-      $('motion').textContent=({off:'启用体感',requesting:'等待授权',waiting:'等候体感',on:'体感已开'})[value];
+      $('motion').textContent=window.RitualMotion.labels[value];
       $('motion').setAttribute('aria-pressed',String(value==='on'));
       if(value==='on')announce('轻轻往返摇动一次，再停稳');
     }
   });
-  $('motion').addEventListener('click',()=>{if(motion.status==='off')motion.enable();else motion.stop();});
+  $('motion').addEventListener('click',motion.toggle);
   try { if (localStorage.getItem('dengyu.avatar.v1') === 'boy') avatarStyle = 'boy'; } catch (_) {}
   try { journal = window.Fortunes.createJournal(localStorage); } catch (_) {}
   try {

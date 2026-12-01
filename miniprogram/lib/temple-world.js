@@ -1364,6 +1364,10 @@
 
   TempleWorld.prototype._updateFortune = function (dt) {
     var phase=this.fortunePhase,actor=this.player,p=actor.group.position;
+    // Small pre-count response; the confirmed shake owns the larger ritual animation.
+    var rock=phase==='atTable'?(this.motionRock||0):0;
+    this.motionRock=rock*Math.exp(-dt*14);
+    if(phase==='atTable'&&!this.fortuneShakes)this.cupGroup.rotation.z=rock*.075;
     if(phase==='walking') {
       this.fortuneClock+=dt;
       if(distance(p,DRAW_SPOT)<.30) this._waitForShake();
@@ -1385,7 +1389,7 @@
       grip.z-=.05;
       var take=this.fortuneShakes===1?ramp(0,.40,fraction):1;
       this.cupGroup.position.set(lerp(DRAW_TABLE.x,grip.x,take),lerp(this.tableTop+.235,grip.y,take),lerp(DRAW_TABLE.z,grip.z,take));
-      this.cupGroup.rotation.set(pulse*.41,0,pulse*.26);
+      this.cupGroup.rotation.set(pulse*.41,0,pulse*.26+rock*.075);
       if(phase==='shaking') this.fortuneProgress=(this.fortuneShakes-1+fraction)/SHAKE_COUNT;
       if(phase==='shaking'&&fraction===1) {
         this.fortunePhase=this.fortuneShakes===SHAKE_COUNT?'dropping':'atTable';

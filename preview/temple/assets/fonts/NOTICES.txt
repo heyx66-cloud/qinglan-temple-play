@@ -1,13 +1,6 @@
-Qinglan Inscription — web subset of LXGW WenKai Regular.
+Qinglan Kai — web subset of LXGW WenKai Regular, used on all three fortune papers.
 Copyright 2021–2026 LXGW. Copyright 2020 The Klee Project Authors.
 Upstream: https://github.com/lxgw/LxgwWenKai
-License including reserved names and additional permission: OFL-kai.txt
-
-Qinglan Book — web subset of Noto Serif CJK SC Regular.
-© 2017–2024 Adobe (http://www.adobe.com/).
-Upstream: https://github.com/notofonts/noto-cjk/tree/main/Serif
-License: OFL-song.txt
-
-Both derivatives are distributed under SIL Open Font License 1.1. The original
-notices are retained in the fonts. The subsets have new internal family and
-PostScript names and contain the characters needed by this edition's fortunes.
+Distributed under SIL Open Font License 1.1, reproduced in OFL-kai.txt.
+This derivative retains the upstream copyright and license, uses new font names
+and contains the characters used by this edition's poems, notes and controls.

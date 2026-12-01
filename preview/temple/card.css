@@ -1,85 +1,84 @@
 @font-face {
-  font-family: 'Qinglan Inscription';
-  src: url('assets/fonts/inscription.woff2') format('woff2');
-  font-style: normal;
+  font-family: 'Qinglan Kai';
+  src: url('assets/fonts/qinglan-kai.woff2') format('woff2');
   font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Qinglan Book';
-  src: url('assets/fonts/book.woff2') format('woff2');
   font-style: normal;
-  font-weight: 400;
   font-display: swap;
 }
 .dialog[data-panel="fortune"] {
   width: min(100%, 430px);
-  background: #d6dfcc;
-  color: #243b33;
+  background: #e2e5d6;
+  color: #263b34;
   scrollbar-gutter: auto;
 }
 .fortune-paper {
-  padding: 9px;
-  color: #243b33;
-  background-color: #d6dfcc;
-  background-image: radial-gradient(ellipse at 12% 20%, #ececce50, transparent 65%),
-    url('assets/cards/paper.webp');
-  background-size: auto, 128px 128px;
+  padding: 0;
+  color: #263b34;
+  background: #e2e5d6 url('assets/cards/paper.webp') repeat;
+  background-size: 180px 180px;
   user-select: text;
   -webkit-user-select: text;
 }
-.fortune-border {border: 3px double #637f6d;}
+.fortune-border {border: 0;}
 .fortune-scene::after {display: none;}
-.fortune-picture {aspect-ratio: 1.84; object-position: 50% 56%; filter: none;}
-.fortune-number, .fortune-grade, .fortune-poem h2, .fortune-note h2, .bamboo-number {
-  font-family: 'Qinglan Inscription', serif;
+.fortune-picture {aspect-ratio: 2.45; object-position: 50% 52%; filter: none;}
+.fortune-paper .fortune-number, .fortune-paper .fortune-grade,
+.fortune-paper h2, .fortune-paper .poem-lines p, .fortune-paper .fortune-note p,
+.dialog[data-panel="fortune"] .panel-actions button, .bamboo-number,
+.journal-number, .journal-grade:not(.pending-grade) {
+  font-family: 'Qinglan Kai', serif;
   font-weight: 400;
   font-synthesis: none;
 }
-.journal-number, .journal-grade:not(.pending-grade) {
-  font-family: 'Qinglan Inscription', serif;
-}
 .fortune-number {
-  padding: 8px clamp(13px,5vw,24px);
-  font-size: clamp(25px,6vw,30px);
-  border-color: #637f6d;
+  border: 0;
+  padding: 16px clamp(18px, 7vw, 34px) 0;
+  font-size: 21px;
+  letter-spacing: .07em;
 }
 .fortune-grade {
-  color: #84482f;
   min-width: 0;
-  padding: 1px 6px 0;
-  font-size: 23px;
-  border: 1px solid #9e654d;
+  padding: 0;
+  color: #88452e;
+  border: 0;
   transform: none;
+  font-size: 21px;
 }
 .fortune-poem {
   min-height: auto;
-  padding: 18px clamp(10px,4vw,21px) 17px;
-  gap: clamp(7px,3vw,20px);
+  align-items: flex-start;
+  gap: clamp(9px, 4vw, 20px);
+  padding: 15px clamp(18px, 7vw, 34px) 24px;
 }
-.fortune-poem h2, .fortune-note h2 {color: #344c3e; line-height: 1.15;}
-.fortune-poem h2 {font-size: clamp(27px,7.2vw,34px); letter-spacing: .14em;}
-.poem-lines {min-width: 0; gap: 3px;}
-.poem-lines p {
-  font: 400 clamp(20px,5.6vw,26px)/1.28 'Qinglan Book', serif;
+.fortune-paper .fortune-poem h2, .fortune-paper .fortune-note h2 {
+  color: #506659;
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: .14em;
+  margin: 3px 0 0;
+}
+.poem-lines {min-width: 0; gap: 2px;}
+.fortune-paper .poem-lines p {
+  font-size: clamp(25px, 7.7vw, 33px);
+  line-height: 1.3;
   letter-spacing: .15em;
   white-space: nowrap;
 }
 .fortune-note {
   align-items: flex-start;
-  padding: 16px clamp(12px,4vw,20px) 19px;
-  gap: clamp(12px,4vw,22px);
-  border-top: 1px solid #809782;
+  margin-inline: clamp(18px, 7vw, 34px);
+  padding: 16px 0 18px;
+  gap: 13px;
+  border-top: 1px solid #87978580;
 }
-.fortune-note h2 {font-size: 25px; margin: 3px 0 0; letter-spacing: .14em;}
-.fortune-note p {
-  font: 400 17px/1.8 'Qinglan Book', serif;
-  font-synthesis: none;
-  letter-spacing: .02em;
+.fortune-paper .fortune-note p {
+  font-size: 17px;
+  line-height: 1.72;
+  letter-spacing: .01em;
   overflow-wrap: anywhere;
   text-align: start;
 }
-.dialog[data-panel="fortune"] .panel-actions {background: #d6dfcc; padding: 5px 16px 14px;}
+.dialog[data-panel="fortune"] .panel-actions {background: #e2e5d6; padding: 4px 16px 15px;}
 #motion {min-height: 40px; font-size: 14px; background: #ece4c9; color: #253e35; margin-right: 6px;}
 #motion[aria-pressed="true"] {background: #344e42; color: white;}
 .ritual-status #cancel-walk {min-height: 40px;}
